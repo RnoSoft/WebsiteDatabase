@@ -1,0 +1,10 @@
+Camra;https://camra.org.uk/
+Camra.Pubs.HestBank.Crossing;https://camra.org.uk/pubs/crossing-hest-bank-119728
+Camra.Pubs.Lancaster.TiteAndLocke;https://camra.org.uk/pubs/tite-locke-lancaster-195855
+Camra.Pubs.Lancaster.Gregson;https://camra.org.uk/pubs/gregson-lancaster-119346
+Camra.Pubs.Morecambe.TideAndTap;https://camra.org.uk/pubs/tide-tap-morecambe-199060
+Camra.Pubs.Morecambe.LittleBare;https://camra.org.uk/pubs/little-bare-morecambe-119662
+Camra.Pubs.Morecambe.EricBartholomew;https://camra.org.uk/pubs/eric-bartholomew-morecambe-119418
+Food.Restaurant.Morecambe.MumbaiNo9;https://mumbaino9.com/
+Lancaster.Castle;https://camra.org.uk/pubs/tide-tap-morecambe-199060
+Photography.Software.Affinity;https://www.affinity.studio/photo-editing-software
