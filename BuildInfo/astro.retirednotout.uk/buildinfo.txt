@@ -1,0 +1,15 @@
+build.start: 2026-12-08 08:30:04Z
+directory.website.database: d:\OneDrive\Websites\WebsiteDatabase
+directory.log: c:\OneDrive\Temp\Astro.Logs\astro.retirednotout.uk
+site: astro.retirednotout.uk
+link.internal:digitising-old-slides-and-negatives,/about
+link.external:Photography.Software.Affinity,/about
+link.internal:copyright,/about
+link.external:Camra,/about
+link.internal:durham-victoria-inn-2012,/about
+link.internal:burscough-pub-hop-vine-2025-01-22,/about
+link.internal:contact,/copyright
+link.internal:contact,/copyright
+link.internal:copyright,/info
+link.internal:contact,/info
+build.end: 2026-12-08 08:30:04Z
